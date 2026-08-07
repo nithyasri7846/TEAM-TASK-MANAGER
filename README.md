@@ -1,40 +1,38 @@
-# TaskForge
+# 🚀 TaskForge
 
-TaskForge is a full-stack Team Task Management web application that enables teams to manage projects, assign tasks, and track progress with role-based access control.
+TaskForge is a full-stack Team Task Management application that helps teams organize projects, assign tasks, track progress, and collaborate efficiently using role-based access control.
 
-## Features
+---
 
-- User Authentication (Signup & Login)
-- Project Creation and Management
-- Team Member Management
-- Task Creation and Assignment
-- Task Status Tracking (To Do, In Progress, Done)
-- Dashboard with Task Statistics
-- Role-Based Access Control (Admin & Member)
+## ✨ Features
 
-## Tech Stack
+| Feature | Description |
+|---------|-------------|
+| 🔐 Authentication | Secure Signup & Login using JWT |
+| 📁 Project Management | Create and manage projects |
+| 👥 Team Management | Add and manage project members |
+| ✅ Task Management | Create, assign, update, and delete tasks |
+| 📊 Dashboard | View task statistics and project progress |
+| 🛡️ Role-Based Access | Admin and Member permissions |
 
-### Frontend
-- React (Vite)
-- React Router
-- Axios
+---
 
-### Backend
-- FastAPI
-- SQLAlchemy
-- Pydantic
-- JWT Authentication
+## 🛠️ Tech Stack
 
-### Database
-- PostgreSQL
+| Layer | Technology |
+|--------|------------|
+| Frontend | React (Vite), React Router, Axios |
+| Backend | FastAPI, SQLAlchemy, Pydantic |
+| Authentication | JWT |
+| Database | PostgreSQL |
+| Deployment | Railway |
 
-### Deployment
-- Railway
+---
 
-## Project Structure
+## 📂 Project Structure
 
-```
-team-task-manager/
+```text
+TaskForge/
 │
 ├── backend/
 │   ├── app/
@@ -49,7 +47,9 @@ team-task-manager/
 └── README.md
 ```
 
-## Installation
+---
+
+## ⚙️ Installation
 
 ### Backend
 
@@ -69,32 +69,37 @@ npm install
 npm run dev
 ```
 
-## Environment Variables
+---
+
+## 🔑 Environment Variables
 
 ### Backend
 
-```
-DATABASE_URL=
-JWT_SECRET=
-JWT_ALGORITHM=HS256
-ACCESS_TOKEN_EXPIRE_MINUTES=1440
-CORS_ORIGINS=
-```
+| Variable | Description |
+|----------|-------------|
+| DATABASE_URL | PostgreSQL Database URL |
+| JWT_SECRET | Secret key for JWT |
+| JWT_ALGORITHM | HS256 |
+| ACCESS_TOKEN_EXPIRE_MINUTES | Token expiration time |
+| CORS_ORIGINS | Allowed frontend URLs |
 
 ### Frontend
 
-```
-VITE_API_URL=
-```
+| Variable | Description |
+|----------|-------------|
+| VITE_API_URL | Backend API URL |
 
-## Live Demo
+---
 
-**Frontend:**  
-`<Railway Frontend URL>`
+## 🌐 Live Demo
 
-**Backend:**  
-`<Railway Backend URL>`
+| Service | URL |
+|---------|-----|
+| Frontend | `<Frontend Railway URL>` |
+| Backend | `<Backend Railway URL>` |
 
-## Author
+---
+
+## 👤 Author
 
 **Nithya Sri P R**
