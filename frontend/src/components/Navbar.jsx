@@ -15,7 +15,7 @@ export default function Navbar() {
   return (
     <nav className="navbar">
       <div className="navbar-brand">
-        <Link to="/projects">Team Task Manager</Link>
+        <Link to="/projects">TaskForge</Link>
       </div>
       <div className="navbar-links">
         <Link to="/projects">Projects</Link>
