@@ -95,7 +95,7 @@ npm run dev
 ---
 ## 🌐 Live Demo
 
-👉 [Open TaskForge]([https://team-task-manager-frontend-7826.up.railway.app/])
+👉 [Open TaskForge](https://team-task-manager-frontend-7826.up.railway.app/)
 
 ---
 
