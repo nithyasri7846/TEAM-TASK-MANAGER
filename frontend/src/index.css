@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
 
 :root {
   --ink: #16241f;
@@ -13,9 +13,24 @@
   --danger: #a3402f;
   --radius: 4px;
 }
-
-* {
-  box-sizing: border-box;
+*,
+*::before,
+*::after,
+button,
+input,
+textarea,
+select,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+a,
+span,
+div,
+p {
+    font-family: 'Manrope', sans-serif !important;
 }
 
 html,
@@ -36,7 +51,7 @@ h1,
 h2,
 h3 {
   font-family:'Manrope',sans-serif;
-  font-weight:800;
+  font-weight:700;
   letter-spacing: -0.01em;
   margin: 0 0 0.4em 0;
   color: var(--ink);
@@ -62,7 +77,7 @@ a {
 }
 
 button {
-  font-family: 'Inter', sans-serif;
+  font-family: 'Manrope', sans-serif;
   font-weight: 600;
   font-size: 0.9rem;
   background: var(--pine);
@@ -115,7 +130,7 @@ a:focus-visible {
 input,
 textarea,
 select {
-  font-family: 'Inter', sans-serif;
+  font-family: 'Manrope', sans-serif;
   font-size: 0.95rem;
   padding: 0.55rem 0.7rem;
   border: 1px solid var(--line);
@@ -148,7 +163,7 @@ label {
 }
 
 .navbar-brand a {
-  font-family: 'Fraunces', serif;
+    font-family: 'Manrope', sans-serif;
   font-weight: 700;
   font-size: 1.15rem;
   color: var(--paper);
@@ -323,7 +338,7 @@ main {
 .project-card-footer {
   font-size: 0.78rem;
   color: var(--text-dim);
-  font-family: 'IBM Plex Mono', monospace;
+  font-family: 'Manrope', sans-serif;
   margin-top: 0.6rem;
 }
 
@@ -401,7 +416,7 @@ main {
 }
 
 .stat-value {
-  font-family: 'Fraunces', serif;
+  font-family: 'Manrope', sans-serif;
   font-size: 1.8rem;
   font-weight: 700;
   line-height: 1;
@@ -461,7 +476,7 @@ main {
   gap: 1rem;
   font-size: 0.78rem;
   color: var(--text-dim);
-  font-family: 'IBM Plex Mono', monospace;
+  font-family: 'Manrope', sans-serif;
 }
 
 .task-actions {
