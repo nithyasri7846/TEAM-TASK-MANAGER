@@ -19,14 +19,17 @@ TaskForge is a full-stack Team Task Management application that helps teams orga
 
 ## 🛠️ Tech Stack
 
-| Layer | Technology |
-|--------|------------|
-| Frontend | React (Vite), React Router, Axios |
-| Backend | FastAPI, SQLAlchemy, Pydantic |
-| Authentication | JWT |
-| Database | PostgreSQL |
-| Deployment | Railway |
-
+| Technology | Used For |
+|------------|----------|
+| **React (Vite)** | Building the user interface and creating a fast frontend application |
+| **React Router** | Navigation between pages such as Login, Projects, My Tasks, and Dashboard |
+| **Axios** | Sending HTTP requests between the frontend and FastAPI backend |
+| **FastAPI** | Developing REST APIs for authentication, projects, members, tasks, and dashboard |
+| **SQLAlchemy** | Object Relational Mapper (ORM) used to interact with the PostgreSQL database |
+| **Pydantic** | Request validation and response serialization for FastAPI APIs |
+| **JWT Authentication** | Secure user authentication and authorization using access tokens |
+| **PostgreSQL** | Storing users, projects, team members, and task information |
+| **Railway** | Hosting the frontend, backend, and PostgreSQL database |
 ---
 
 ## 📂 Project Structure
