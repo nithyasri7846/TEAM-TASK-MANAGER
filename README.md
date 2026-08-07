@@ -93,13 +93,9 @@ npm run dev
 | VITE_API_URL | Backend API URL |
 
 ---
-
 ## 🌐 Live Demo
 
-| Service | URL |
-|---------|-----|
-| Frontend | `<Frontend Railway URL>` |
-| Backend | `<Backend Railway URL>` |
+👉 [Open TaskForge]([https://team-task-manager-frontend-7826.up.railway.app/])
 
 ---
 
